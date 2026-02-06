@@ -1,7 +1,7 @@
 import { useState, useEffect, useMemo } from 'react';
 import { Star, RefreshCw, Trash2, MessageCircle, ThumbsUp } from 'lucide-react';
 import ResenaService from '../services/ResenaService';
-import ResenaLikeService from '../services/ResenaLikeService';
+import ResenaLikeService from '../services/resenaLikeService';
 import { getUserId } from '../utils/authStorage';
 import api from '../api/axios';
 
