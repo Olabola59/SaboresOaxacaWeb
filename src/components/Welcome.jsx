@@ -63,7 +63,7 @@ function Welcome() {
               margin: '0 0 64px 0'
             }}
           >
-            Descubre los auténticos<br />sabores de Oaxaca
+            ¡Descubre los auténticos<br />sabores de Oaxaca!
           </p>
 
           {/* Botón Principal */}
